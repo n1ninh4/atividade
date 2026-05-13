@@ -1,0 +1,238 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+
+  /* 🎀 Fundo principal */
+  background-color: #2d1023;
+
+  font-family: 'Poppins', sans-serif;
+  color: #fff5fa;
+}
+
+.card {
+  /* 💖 Card feminino */
+  background-color: #5e2548;
+
+  padding: 2.5rem;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 32px rgba(255, 105, 180, 0.18);
+
+  border: 1px solid #8f3d6e;
+
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.card h2 {
+  margin-bottom: 1.5rem;
+
+  color: #fff5fa;
+
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.inputGroup label {
+  margin-bottom: 0.5rem;
+
+  font-weight: 500;
+
+  color: #f7c6dc;
+
+  font-size: 0.875rem;
+}
+
+.inputGroup input {
+  padding: 0.875rem;
+
+  /* 💅 Input feminino */
+  background-color: #2d1023;
+
+  border: 1px solid #8f3d6e;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+
+  color: #fff5fa;
+
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.inputGroup input::placeholder {
+  color: #dca3bf;
+}
+
+.inputGroup input:focus {
+  outline: none;
+
+  border-color: #ff69b4;
+
+  box-shadow: 0 0 0 2px rgba(255, 105, 180, 0.35);
+}
+
+/* 💖 Botão principal */
+.button {
+  padding: 1rem;
+
+  background: linear-gradient(
+    135deg,
+    #ff9ecf,
+    #ff69b4,
+    #d63384
+  );
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+
+  margin-top: 0.5rem;
+
+  box-shadow: 0 4px 15px rgba(255, 105, 180, 0.2);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.35);
+}
+
+/* 🌸 Área de ações */
+.actions {
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.75rem;
+
+  margin-top: 1.5rem;
+
+  border-top: 1px solid #8f3d6e;
+
+  padding-top: 1.5rem;
+}
+
+/* 🔗 Botões de link */
+.linkButton {
+  background: none;
+  border: none;
+
+  color: #f7c6dc;
+
+  cursor: pointer;
+
+  font-size: 0.875rem;
+
+  transition: color 0.2s;
+}
+
+.linkButton:hover {
+  color: #fff5fa;
+
+  text-decoration: underline;
+}
+
+/* 🚦 Feedbacks */
+.feedback {
+  padding: 0.875rem;
+
+  border-radius: 10px;
+
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+/* ✅ Sucesso */
+.success {
+  background-color: #3d8b65;
+
+  color: white;
+}
+
+/* ❌ Erro */
+.error {
+  background-color: #d94f70;
+
+  color: white;
+}
+
+/* ℹ️ Informação */
+.info {
+  background-color: #8f3d6e;
+
+  color: white;
+}
+
+/* 🔒 Campo senha */
+.passwordWrapper {
+  position: relative;
+
+  display: flex;
+
+  width: 100%;
+}
+
+.passwordWrapper input {
+  width: 100%;
+
+  padding-right: 4.5rem;
+
+  box-sizing: border-box;
+}
+
+/* 👁 Botão mostrar senha */
+.togglePasswordBtn {
+  position: absolute;
+
+  right: 12px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  background: transparent;
+
+  border: none;
+
+  color: #ff85c1;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  padding: 0;
+
+  transition: color 0.2s;
+}
+
+.togglePasswordBtn:hover {
+  color: #ffd1e6;
+}
